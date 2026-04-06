@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{ title }} | NexView</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body class="result-page">
+  <div class="bg-orb orb-1"></div>
+  <div class="bg-orb orb-2"></div>
+  <main class="result-wrap reveal">
+    <div class="result-card glass">
+      <span class="tag">Success</span>
+      <h1>{{ title }}</h1>
+      <p>{{ message }}</p>
+      <div class="result-actions">
+        <a class="btn btn-primary" href="{{ file_url }}">Download {{ file_name }}</a>
+        <a class="btn btn-secondary" href="{{ url_for('index') }}">Back to Home</a>
+      </div>
+    </div>
+  </main>
+  <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>
